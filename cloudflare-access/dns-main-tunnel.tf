@@ -18,7 +18,7 @@ locals {
   main_tunnel_dns_names = [
     "stuff-quiz", "gym", "grocery", "wordle", "@", "admin", "app", "docs",
     "ansible", "proxmox", "job-hunter", "jira", "notepad", "sftp",
-    "mcu", "money", "heater",
+    "money", "heater",
     "bens-list", "proxui",
   ]
 }
